@@ -36,7 +36,7 @@ export const games = [
       "Monetization"
     ],
     "link": "https://www.roblox.com/games/93325887899188",
-    "visits": 975081,
+    "visits": 1199376,
     "icon": "assets/games/93325887899188-icon.png",
     "thumb": "assets/games/93325887899188-thumb.png"
   },
