@@ -79,10 +79,30 @@ export const games = [
     "hideCCU": true,
     "title": "Dive",
     "blurb": "Dive into a giant blue hole through 13 zones down to 2,000m, harpoon 200+ fish and leviathans, hunt rare mutations and show off your best catches on your plot.",
-    "tags": ["Live events", "Investments", "Systems"],
+    "tags": [
+      "Live events",
+      "Investments",
+      "Systems"
+    ],
     "link": "https://www.roblox.com/games/115870835122969",
     "visits": 71399,
     "icon": "assets/games/115870835122969-icon.png",
     "thumb": "assets/games/115870835122969-thumb.png"
+  },
+  {
+    "maxCCU": 1045,
+    "role": "Helped design & work on",
+    "title": "Sort 5,000 Spiders",
+    "blurb": "Locked in a lab with a mountain of spiders. Grab them, tell three species apart and carry each to the right terrarium before they crawl up your legs or bite.",
+    "tags": [
+      "Game design",
+      "Systems",
+      "UI",
+      "Co-op"
+    ],
+    "link": "https://www.roblox.com/games/118177291152048",
+    "visits": 122605,
+    "icon": "assets/games/118177291152048-icon.png",
+    "thumb": "assets/games/118177291152048-thumb.png"
   }
 ];

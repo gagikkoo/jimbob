@@ -84,6 +84,8 @@ for (const link of targets) {
       merged.maxCCU = p.value;
       console.log(`  ! RoWatcher rounds this peak to ${p.value}. Open rowatcher.com/games/<id>/game/dying in a browser for the exact number.`);
     }
+    // RoWatcher can lag a day or two behind a new game; the peak is never lower than who's playing right now.
+    if ((Number(fresh.playingNow) || 0) > (Number(merged.maxCCU) || 0)) merged.maxCCU = Number(fresh.playingNow);
     if (i >= 0) list[i] = merged;
     else list.push(merged);
     console.log(`✓ ${merged.title}: ${merged.visits.toLocaleString()} visits, max CCU ${merged.maxCCU} (playing now: ${fresh.playingNow})`);
